@@ -18,7 +18,7 @@
 
 **NeuroScreen-AI** adalah aplikasi web skrining awal risiko penyakit Alzheimer berbasis pola klinis, gaya hidup, dan kognitif yang dikembangkan sebagai proyek **Tugas Besar Program Studi Teknik Komputer, Fakultas Teknik Elektro, Universitas Telkom**.
 
-Aplikasi ini mengimplementasikan dua algoritma *machine learning* yang ringan, cepat, dan interpretatif secara paralel—**K-Nearest Neighbors (`K-NN`, $k = 5$)** dan **Gaussian Naïve Bayes (`GNB`)**—pada **15 fitur klinis dan kognitif terpenting** dari 2.149 data pasien.
+Aplikasi ini mengimplementasikan dua algoritma *machine learning* yang ringan, cepat, dan interpretatif secara paralel **K-Nearest Neighbors (`K-NN`, $k = 5$)** dan **Gaussian Naïve Bayes (`GNB`)** pada **15 fitur klinis dan kognitif terpenting** dari 2.149 data pasien.
 
 Dirancang dengan antarmuka **mobile-first guided wizard** (terinspirasi dari alur *track symptoms* yang ramah pengguna), pasien maupun keluarga dapat melakukan skrining dalam **5 langkah singkat berbasis ikon** tanpa perlu menghafal istilah medis yang rumit.
 
