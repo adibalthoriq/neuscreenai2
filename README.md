@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 NeuroScreen-AI
+# NeuroScreen-AI
 ### Sistem Klasifikasi Risiko Dini Penyakit Alzheimer Berbasis Pola Klinis dan Kognitif Menggunakan K-Nearest Neighbors (K-NN) dan Gaussian Naïve Bayes
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-NeuroScreen--AI-5B3CC4?style=for-the-badge&logo=render&logoColor=white)](https://neuroscreen-ai-v2.onrender.com/)
@@ -14,7 +14,7 @@
 
 ---
 
-## 📌 Tentang Proyek
+## Tentang Proyek
 
 **NeuroScreen-AI** adalah aplikasi web skrining awal risiko penyakit Alzheimer berbasis pola klinis, gaya hidup, dan kognitif yang dikembangkan sebagai proyek **Tugas Besar Program Studi Teknik Komputer, Fakultas Teknik Elektro, Universitas Telkom**.
 
@@ -24,18 +24,18 @@ Dirancang dengan antarmuka **mobile-first guided wizard** (terinspirasi dari alu
 
 ---
 
-## ✨ Fitur Utama
+## Fitur Utama
 
-- **🧭 Alur Skrining 5 Langkah Berbasis Ikon (*Guided Wizard*)**
+- **Alur Skrining 5 Langkah Berbasis Ikon (*Guided Wizard*)**
   1. **Skala Ingatan & Fokus (MMSE):** Pemilihan tingkat visual (ekspresi & deskripsi sehari-hari) + slider skor MMSE opsional.
   2. **Pemilih Gejala (*Symptom Bubbles*):** Ketuk ikon gejala yang dirasakan (otomatis memetakan `MemoryComplaints` dan `BehavioralProblems`).
   3. **Aktivitas & Kemandirian Harian:** Kartu intuitif untuk `ADL` dan `FunctionalAssessment`.
   4. **Gaya Hidup & Kebiasaan:** Chip cepat untuk kualitas tidur, pola makan, aktivitas fisik, konsumsi alkohol, dan BMI.
   5. **Profil Kesehatan / Data Lab:** 3 preset cepat (*Normal*, *Perbatasan*, *Tinggi*) + opsi input eksak dengan kalkulasi otomatis `TG_HDL_Index`.
-- **⚖️ Prediksi Paralel 2 Model AI:** Menampilkan skor risiko gabungan (circular gauge), perbandingan probabilitas **K-NN (k=5)** vs **Gaussian Naïve Bayes**, chip faktor risiko terdeteksi, serta saran tindak lanjut.
-- **⚡ Demo Cepat (Simulasi):** 3 profil siap uji (*Risiko Tinggi*, *Perbatasan*, *Risiko Rendah*) untuk demonstrasi instan.
-- **🗓️ Riwayat Skrining Lokal:** Menyimpan catatan skrining di browser (`localStorage`) lengkap dengan waktu dan skor risiko.
-- **📊 Galeri Evaluasi Model:** Menampilkan hasil eksperimen langsung di dalam aplikasi.
+- ** Prediksi Paralel 2 Model AI:** Menampilkan skor risiko gabungan (circular gauge), perbandingan probabilitas **K-NN (k=5)** vs **Gaussian Naïve Bayes**, chip faktor risiko terdeteksi, serta saran tindak lanjut.
+- ** Demo Cepat (Simulasi):** 3 profil siap uji (*Risiko Tinggi*, *Perbatasan*, *Risiko Rendah*) untuk demonstrasi instan.
+- ** Riwayat Skrining Lokal:** Menyimpan catatan skrining di browser (`localStorage`) lengkap dengan waktu dan skor risiko.
+- ** Galeri Evaluasi Model:** Menampilkan hasil eksperimen langsung di dalam aplikasi.
 
 ---
 
@@ -49,8 +49,8 @@ Model dilatih pada **2.149 data pasien** (1.389 Non-Alzheimer / 64,63%; 760 Alzh
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | K-NN (35 Fitur) | 71,94 | 64,60 | 45,61 | 86,33 | 53,47 | 0,7403 |
 | Gaussian Naïve Bayes (35 Fitur) | 79,69 | 71,00 | 71,93 | 83,93 | 71,46 | 0,8668 |
-| **K-NN (k=5, 15 Fitur) ⭐** | **82,17** | **76,04** | **72,37** | **87,53** | **74,16** | 0,8696 |
-| **Gaussian Naïve Bayes (15 Fitur) ⭐** | 80,93 | 73,54 | 71,93 | 85,85 | 72,73 | **0,8872** |
+| **K-NN (k=5, 15 Fitur) ** | **82,17** | **76,04** | **72,37** | **87,53** | **74,16** | 0,8696 |
+| **Gaussian Naïve Bayes (15 Fitur) ** | 80,93 | 73,54 | 71,93 | 85,85 | 72,73 | **0,8872** |
 
 ### 2. Validasi Silang 5-Fold CV (15 Fitur, n = 2.149)
 
@@ -64,7 +64,7 @@ Model dilatih pada **2.149 data pasien** (1.389 Non-Alzheimer / 64,63%; 760 Alzh
 
 ---
 
-## 🖼️ Visualisasi Arsitektur & Hasil Eksperimen
+## Visualisasi Arsitektur & Hasil Eksperimen
 
 ### Arsitektur Pipeline Sistem
 ![Arsitektur Pipeline NeuroScreen-AI](figures/fig1_arsitektur_neuroscreen.png)
@@ -81,13 +81,13 @@ Model dilatih pada **2.149 data pasien** (1.389 Non-Alzheimer / 64,63%; 760 Alzh
 
 ---
 
-## 🧬 15 Fitur Klinis & Kognitif yang Digunakan
+## 15 Fitur Klinis & Kognitif yang Digunakan
 
 `ADL` • `FunctionalAssessment` • `MMSE` • `DietQuality` • `CholesterolTotal` • `BehavioralProblems` • `CholesterolTriglycerides` • `SleepQuality` • `MemoryComplaints` • `TG_HDL_Index` • `BMI` • `PhysicalActivity` • `AlcoholConsumption` • `CholesterolLDL` • `DiastolicBP`
 
 ---
 
-## 📂 Struktur Direktori
+## Struktur Direktori
 
 ```text
 neuscreenai2/
@@ -111,7 +111,7 @@ neuscreenai2/
 
 ---
 
-## 🚀 Menjalankan Secara Lokal
+## Menjalankan Secara Lokal
 
 1. **Clone repository:**
    ```bash
@@ -132,7 +132,7 @@ neuscreenai2/
 
 ---
 
-## 🔌 Endpoint API
+## Endpoint API
 
 ### `POST /api/predict`
 Mengirimkan 15 fitur pasien (atau `CholesterolHDL` untuk menghitung `TG_HDL_Index` secara otomatis) dan menerima hasil prediksi paralel dari K-NN dan Gaussian Naïve Bayes.
@@ -151,7 +151,7 @@ curl -X POST https://neuroscreen-ai-v2.onrender.com/api/predict \
 
 ---
 
-## 👥 Tim Pengembang
+## Tim Pengembang
 
 **Program Studi S1 Teknik Komputer — Fakultas Teknik Elektro — Universitas Telkom, Bandung**
 
