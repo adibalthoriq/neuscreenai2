@@ -39,7 +39,7 @@ Dirancang dengan antarmuka **mobile-first guided wizard** (terinspirasi dari alu
 
 ---
 
-## 📈 Ringkasan Performa Model
+## Ringkasan Performa Model
 
 Model dilatih pada **2.149 data pasien** (1.389 Non-Alzheimer / 64,63%; 760 Alzheimer / 35,37%) dengan pembagian terstratifikasi **70% latih (1.504)** dan **30% uji (645)** serta validasi silang **5-Fold Stratified Cross-Validation**.
 
